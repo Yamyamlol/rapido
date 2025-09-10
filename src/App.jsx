@@ -45,7 +45,7 @@ const App = () => {
 
   // Floating "I ❤️ U" background
   const FloatingLove = () => {
-    const items = ["I ❤️ U", "💛", "💕", "cutie", "Hotie", "Hootie"];
+    const items = ["I ❤️ U", "💛", "💕", "cutie", "Hotie", "Hotie"];
     return (
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {Array.from({ length: 12 }).map((_, i) => {
